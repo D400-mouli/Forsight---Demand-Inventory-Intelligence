@@ -1,0 +1,6 @@
+sku_id,category,brand,unit_cost,base_price,seasonality_flag
+SKU-001,Home Decor,NorthBay,25,45,High
+SKU-002,Kitchen,NorthBay,18,35,Medium
+SKU-003,Outdoor,NorthBay,30,55,Low
+SKU-004,Home Decor,NorthBay,22,40,High
+SKU-005,Kitchen,NorthBay,20,38,Medium

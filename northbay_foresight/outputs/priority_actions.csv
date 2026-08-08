@@ -1,0 +1,4 @@
+sku_id,action,value_at_stake,risk_flag
+SKU-001,Reorder,18474.28,Stockout
+SKU-003,Reorder,17957.73,Stockout
+SKU-002,Reorder,13158.93,Stockout

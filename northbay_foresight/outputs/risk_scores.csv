@@ -1,0 +1,4 @@
+sku_id,forecast_8w,projected_end_stock,risk_flag,action,value_at_stake,on_hand,open_po,reorder_point,safety_stock
+SKU-001,738.9711361362841,-638.9711361362841,Stockout,Reorder,18474.28,80,20,20,10
+SKU-002,731.0515805773355,-676.0515805773355,Stockout,Reorder,13158.93,45,10,20,8
+SKU-003,598.5909173116663,-586.5909173116663,Stockout,Reorder,17957.73,12,0,15,5
